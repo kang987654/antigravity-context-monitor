@@ -7,6 +7,8 @@
 ![i18n](https://img.shields.io/badge/UI-EN%20%2F%20%ED%95%9C%EA%B5%AD%EC%96%B4-blue)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 
+![Antigravity Context Monitor — Dark & Light Themes](./assets/preview.png)
+
 > **Disclaimer:** Not affiliated with Google. This is an independent community sidecar for Google Antigravity.
 
 ---
@@ -100,8 +102,11 @@ The UI labels, subtexts, and inline help panels automatically reflect custom con
 
 ```text
 antigravity-context-monitor/
-├── server.mjs     # Sidecar HTTP API + self-contained Web UI (zero external deps)
-├── sidecar.json   # Antigravity sidecar manifest & Aux Pane view config
+├── assets/
+│   ├── preview.png         # Dark & Light UI preview for README
+│   └── social-preview.png  # GitHub repository social preview banner
+├── server.mjs              # Sidecar HTTP API + self-contained Web UI (zero external deps)
+├── sidecar.json            # Antigravity sidecar manifest & Aux Pane view config
 ├── .gitignore
 ├── README.md
 └── LICENSE
